@@ -1,0 +1,14 @@
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/Singleton.GeneratedMSBuildEditorConfig.editorconfig
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/Singleton.AssemblyInfoInputs.cache
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/Singleton.AssemblyInfo.cs
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/Singleton.csproj.CoreCompileInputs.cache
+/home/narek/Desktop/Practise2/Singleton/bin/Debug/net8.0/Singleton
+/home/narek/Desktop/Practise2/Singleton/bin/Debug/net8.0/Singleton.deps.json
+/home/narek/Desktop/Practise2/Singleton/bin/Debug/net8.0/Singleton.runtimeconfig.json
+/home/narek/Desktop/Practise2/Singleton/bin/Debug/net8.0/Singleton.dll
+/home/narek/Desktop/Practise2/Singleton/bin/Debug/net8.0/Singleton.pdb
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/Singleton.dll
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/refint/Singleton.dll
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/Singleton.pdb
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/Singleton.genruntimeconfig.cache
+/home/narek/Desktop/Practise2/Singleton/obj/Debug/net8.0/ref/Singleton.dll

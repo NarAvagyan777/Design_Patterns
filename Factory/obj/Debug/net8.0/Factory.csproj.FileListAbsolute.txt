@@ -1,0 +1,14 @@
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/Factory.GeneratedMSBuildEditorConfig.editorconfig
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/Factory.AssemblyInfoInputs.cache
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/Factory.AssemblyInfo.cs
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/Factory.csproj.CoreCompileInputs.cache
+/home/narek/Desktop/Practise2/Factory/bin/Debug/net8.0/Factory
+/home/narek/Desktop/Practise2/Factory/bin/Debug/net8.0/Factory.deps.json
+/home/narek/Desktop/Practise2/Factory/bin/Debug/net8.0/Factory.runtimeconfig.json
+/home/narek/Desktop/Practise2/Factory/bin/Debug/net8.0/Factory.dll
+/home/narek/Desktop/Practise2/Factory/bin/Debug/net8.0/Factory.pdb
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/Factory.dll
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/refint/Factory.dll
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/Factory.pdb
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/Factory.genruntimeconfig.cache
+/home/narek/Desktop/Practise2/Factory/obj/Debug/net8.0/ref/Factory.dll

@@ -1,0 +1,14 @@
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/Abstract_Factory.GeneratedMSBuildEditorConfig.editorconfig
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/Abstract_Factory.AssemblyInfoInputs.cache
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/Abstract_Factory.AssemblyInfo.cs
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/Abstract_Factory.csproj.CoreCompileInputs.cache
+/home/narek/Desktop/Practise2/Abstract_Factory/bin/Debug/net8.0/Abstract_Factory
+/home/narek/Desktop/Practise2/Abstract_Factory/bin/Debug/net8.0/Abstract_Factory.deps.json
+/home/narek/Desktop/Practise2/Abstract_Factory/bin/Debug/net8.0/Abstract_Factory.runtimeconfig.json
+/home/narek/Desktop/Practise2/Abstract_Factory/bin/Debug/net8.0/Abstract_Factory.dll
+/home/narek/Desktop/Practise2/Abstract_Factory/bin/Debug/net8.0/Abstract_Factory.pdb
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/Abstract_Factory.dll
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/refint/Abstract_Factory.dll
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/Abstract_Factory.pdb
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/Abstract_Factory.genruntimeconfig.cache
+/home/narek/Desktop/Practise2/Abstract_Factory/obj/Debug/net8.0/ref/Abstract_Factory.dll

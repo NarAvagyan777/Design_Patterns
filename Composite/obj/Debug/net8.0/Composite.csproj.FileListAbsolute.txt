@@ -1,0 +1,14 @@
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/Composite.GeneratedMSBuildEditorConfig.editorconfig
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/Composite.AssemblyInfoInputs.cache
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/Composite.AssemblyInfo.cs
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/Composite.csproj.CoreCompileInputs.cache
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/bin/Debug/net8.0/Composite
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/bin/Debug/net8.0/Composite.deps.json
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/bin/Debug/net8.0/Composite.runtimeconfig.json
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/bin/Debug/net8.0/Composite.dll
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/bin/Debug/net8.0/Composite.pdb
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/Composite.dll
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/refint/Composite.dll
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/Composite.pdb
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/Composite.genruntimeconfig.cache
+/home/narek/Desktop/Marjinyan_Tnayin2/Composite/obj/Debug/net8.0/ref/Composite.dll

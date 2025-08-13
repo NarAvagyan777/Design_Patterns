@@ -1,0 +1,14 @@
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/bin/Debug/net8.0/Bridge
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/bin/Debug/net8.0/Bridge.deps.json
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/bin/Debug/net8.0/Bridge.runtimeconfig.json
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/bin/Debug/net8.0/Bridge.dll
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/bin/Debug/net8.0/Bridge.pdb
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/Bridge.GeneratedMSBuildEditorConfig.editorconfig
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/Bridge.AssemblyInfoInputs.cache
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/Bridge.AssemblyInfo.cs
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/Bridge.csproj.CoreCompileInputs.cache
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/Bridge.dll
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/refint/Bridge.dll
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/Bridge.pdb
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/Bridge.genruntimeconfig.cache
+/home/narek/Desktop/Marjinyan_Tnayin2/Bridge/obj/Debug/net8.0/ref/Bridge.dll
